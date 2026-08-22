@@ -3,10 +3,10 @@
 /node_modules
 
 # Enviroment
-.env
-.env.dev
-.env.stage
-.env.prod
+# .env
+# .env.dev
+# .env.stage
+# .env.prod
 
 # Logs
 logs
